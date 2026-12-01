@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChatGPT Studiehulp</title>
+  <style>
+    body { font: 14px/1.45 Arial, sans-serif; padding: 14px; color: #222; }
+    h2 { font-size: 19px; margin: 0 0 8px; }
+    p { color: #555; }
+    textarea { box-sizing: border-box; width: 100%; min-height: 180px; padding: 9px; }
+    select, button { box-sizing: border-box; width: 100%; padding: 10px; margin-top: 9px; }
+    button { cursor: pointer; border: 0; border-radius: 6px; background: #222; color: white; }
+    #status { min-height: 38px; margin-top: 10px; color: #176b3a; }
+  </style>
+</head>
+<body>
+  <h2>ChatGPT Studiehulp</h2>
+  <p>Kopieer tekst uit OneNote en plak die hieronder. Kies daarna wat ChatGPT ermee moet doen.</p>
+  <label for="task">Wat wil je doen?</label>
+  <select id="task">
+    <option value="Vat deze leerstof duidelijk samen in het Nederlands. Gebruik overzichtelijke titels en behoud de belangrijke informatie.">Leerstof samenvatten</option>
+    <option value="Leg deze leerstof eenvoudig uit in het Nederlands, alsof je het aan een leerling uitlegt. Geef voorbeelden waar nuttig.">Eenvoudig uitleggen</option>
+    <option value="Maak 10 meerkeuzevragen over deze leerstof. Geef de oplossingen pas onderaan in een aparte verbetersleutel.">Meerkeuzevragen maken</option>
+    <option value="Maak duidelijke flashcards met een vraag op de voorkant en het antwoord op de achterkant.">Flashcards maken</option>
+    <option value="Maak examenvragen over deze leerstof, met een mix van kennis-, inzichts- en toepassingsvragen. Zet de verbetersleutel onderaan.">Examenvragen maken</option>
+  </select>
+  <label for="notes">Je leerstof</label>
+  <textarea id="notes" placeholder="Plak hier de tekst die je uit OneNote hebt gekopieerd..."></textarea>
+  <button id="send">Kopieer prompt en open ChatGPT</button>
+  <div id="status" role="status"></div>
+  <script src="taskpane.js"></script>
+</body>
+</html>
